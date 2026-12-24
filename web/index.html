@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>
-(function(){try{if(/[?&]elegir/.test(location.search))return;var s=localStorage.getItem("telgocor-sucursal");if(s==="la-rioja"||s==="catamarca"){location.replace(s+"/"+location.hash);}}catch(e){}})();
+(function(){try{if(/[?&]elegir/.test(location.search))return;var s=localStorage.getItem("telgocor-sucursal");if(s==="la-rioja"||s==="catamarca"){location.replace(s+"/"+location.search+location.hash);}}catch(e){}})();
 </script>
 <title>Telgocor | ¿Dónde querés comprar? La Rioja o Catamarca</title>
 <meta name="description" content="Telgocor Aislantes Térmicos. La Rioja: placas, ladrillos para techos, molduras, telgopor granulado y esferas para la construcción. Catamarca: decoración para fiestas y eventos y materiales para la construcción.">
@@ -72,6 +72,8 @@ footer{flex:none;text-align:center;font-size:.8rem;color:#bdbdbd;padding:16px;li
 @media (prefers-reduced-motion:reduce){.suc img,.entrar,.entrar span{transition:none}}
 :focus-visible{outline:3px solid #fff}
 </style>
+<link rel="stylesheet" href="fiestas/fiestas.css">
+<script src="fiestas/fiestas.js"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -111,6 +113,7 @@ footer{flex:none;text-align:center;font-size:.8rem;color:#bdbdbd;padding:16px;li
     <span class="entrar">Comprar en Catamarca <span aria-hidden="true">→</span></span>
   </a>
 </main>
+<script>Fiestas.selector()</script>
 <footer>Recordamos tu sucursal para la próxima visita. Podés cambiarla cuando quieras desde el menú.</footer>
 <script>
 (function(){

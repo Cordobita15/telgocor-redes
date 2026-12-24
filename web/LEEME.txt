@@ -13,3 +13,7 @@ Links directos para compartir: telgocor.com/la-rioja/ y telgocor.com/catamarca/
 
 Cómo subirla: telgocor.com es el Worker "telgocor" en Cloudflare (Workers & Pages).
 Subí la carpeta COMPLETA (no solo index.html) como nueva versión de ese Worker.
+
+FIESTAS 2026/2027
+El tema de Navidad y Año Nuevo está en la carpeta fiestas/. Cambia solo (Navidad hasta el 25/12, "Gracias por este 2026" del 26 al 31/12, Año Nuevo del 1 al 6/1) y se apaga solo el 7/1/2027.
+Para probarlo: agregar ?fiestas=navidad, ?fiestas=fin, ?fiestas=anio o ?fiestas=0 (apagado) a la dirección.
