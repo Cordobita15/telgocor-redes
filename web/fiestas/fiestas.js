@@ -1,7 +1,7 @@
 /* FIESTAS 2026/2027: tema de Navidad y Año Nuevo para las tres páginas.
    Se cambia y se apaga solo, en hora argentina:
-     navidad  hasta el 25/12/2026
-     fin      del 26/12 al 31/12/2026
+     navidad  hasta el 29/12/2026
+     fin      30 y 31/12/2026
      anio     del 1/1 al 6/1/2027
    Después del 6/1 las páginas quedan como siempre, sin tocar nada.
    Para probar: ?fiestas=navidad | fin | anio | 1 (según la fecha) | 0 (apagado).
@@ -12,7 +12,7 @@
   var ahora = Date.now();
   function dia(f) { return Date.parse(f + "T00:00:00-03:00"); }
 
-  var fecha = ahora < dia("2026-12-26") ? "navidad" : ahora < dia("2027-01-01") ? "fin" : "anio";
+  var fecha = ahora < dia("2026-12-30") ? "navidad" : ahora < dia("2027-01-01") ? "fin" : "anio";
   var fase = ahora < dia("2027-01-07") ? fecha : null;
 
   var pedido = (location.search.match(/[?&]fiestas=(\w+)/) || [])[1];
@@ -38,12 +38,12 @@
   };
   var TEXTOS = {
     "la-rioja": {
-      navidad: ["Feliz", "Navidad", "El equipo de Telgocor La Rioja te desea una noche cerca de los tuyos, con la mesa llena y la casa llena de alegría."],
+      navidad: ["Feliz", "Navidad", "El equipo de Telgocor La Rioja te desea unos días cerca de los tuyos, con la mesa llena y la casa llena de alegría."],
       fin: ["Gracias por", "este 2026", "Por cada obra, cada techo y cada idea que nos confiaste. <b>¡Nos vemos en el 2027!</b>"],
       anio: ["Feliz", "Año Nuevo", "Que el 2027 sea el año de construir lo que venís soñando: la casa, el techo o esa ampliación pendiente."]
     },
     "catamarca": {
-      navidad: ["Feliz", "Navidad", "El equipo de Telgocor Catamarca te desea una noche cerca de los tuyos, con la mesa llena y la casa llena de alegría."],
+      navidad: ["Feliz", "Navidad", "El equipo de Telgocor Catamarca te desea unos días cerca de los tuyos, con la mesa llena y la casa llena de alegría."],
       fin: ["Gracias por", "este 2026", "Por cada fiesta, cada obra y cada idea que nos confiaste. <b>¡Nos vemos en el 2027!</b>"],
       anio: ["Feliz", "Año Nuevo", "Que el 2027 venga con muchos motivos para festejar y muchos proyectos para construir."]
     }
