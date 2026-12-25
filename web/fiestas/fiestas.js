@@ -2,8 +2,8 @@
    Se cambia y se apaga solo, en hora argentina:
      navidad  hasta el 29/12/2026
      fin      30 y 31/12/2026
-     anio     del 1/1 al 6/1/2027
-   Después del 6/1 las páginas quedan como siempre, sin tocar nada.
+     anio     del 1/1 al 7/1/2027
+   Después del 7/1 las páginas quedan como siempre, sin tocar nada.
    Para probar: ?fiestas=navidad | fin | anio | 1 (según la fecha) | 0 (apagado).
    La elección se mantiene mientras la pestaña siga abierta. */
 (function () {
@@ -13,7 +13,7 @@
   function dia(f) { return Date.parse(f + "T00:00:00-03:00"); }
 
   var fecha = ahora < dia("2026-12-30") ? "navidad" : ahora < dia("2027-01-01") ? "fin" : "anio";
-  var fase = ahora < dia("2027-01-07") ? fecha : null;
+  var fase = ahora < dia("2027-01-08") ? fecha : null;
 
   var pedido = (location.search.match(/[?&]fiestas=(\w+)/) || [])[1];
   try {
