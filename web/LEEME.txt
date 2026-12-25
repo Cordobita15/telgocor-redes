@@ -17,3 +17,7 @@ Subí la carpeta COMPLETA (no solo index.html) como nueva versión de ese Worker
 FIESTAS 2026/2027
 El tema de Navidad y Año Nuevo está en la carpeta fiestas/. Cambia solo (Navidad hasta el 29/12, "Gracias por este 2026" el 30 y 31/12, Año Nuevo del 1 al 7/1) y se apaga solo el 8/1/2027.
 Para probarlo: agregar ?fiestas=navidad, ?fiestas=fin, ?fiestas=anio o ?fiestas=0 (apagado) a la dirección.
+
+REGISTRO DE VISITAS
+medir/medir.js manda a /api/medir (web-worker/worker.js) un registro anónimo que queda en la base D1 "telgocor-visitas" (web-worker/esquema.sql).
+Para no contar un dispositivo propio, abrir una vez telgocor.com/?yo=1 en ese dispositivo.

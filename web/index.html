@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>
-(function(){try{if(/[?&]elegir/.test(location.search))return;var s=localStorage.getItem("telgocor-sucursal");if(s==="la-rioja"||s==="catamarca"){location.replace(s+"/"+location.search+location.hash);}}catch(e){}})();
+(function(){try{if(/[?&]elegir/.test(location.search))return;var s=localStorage.getItem("telgocor-sucursal");if(s==="la-rioja"||s==="catamarca"){try{sessionStorage.setItem("telgocor-origen",document.referrer);}catch(e){}location.replace(s+"/"+location.search+location.hash);}}catch(e){}})();
 </script>
 <title>Telgocor | ¿Dónde querés comprar? La Rioja o Catamarca</title>
 <meta name="description" content="Telgocor Aislantes Térmicos. La Rioja: placas, ladrillos para techos, molduras, telgopor granulado y esferas para la construcción. Catamarca: decoración para fiestas y eventos y materiales para la construcción.">
@@ -128,5 +128,6 @@ footer{flex:none;text-align:center;font-size:.8rem;color:#bdbdbd;padding:16px;li
   });
 })();
 </script>
+<script src="medir/medir.js" defer></script>
 </body>
 </html>
